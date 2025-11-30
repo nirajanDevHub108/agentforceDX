@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <canEscalate>false</canEscalate>
+    <description>This topic is used to streamline booking processes and monitor availability. It applies to customer requests for managing existing reservations or making new ones.</description>
+    <developerName>p_16jQy000001AUfN_Reservation_Management</developerName>
+    <genAiFunctions>
+        <functionName>SvcCopilotTmpl__GetReservationTimeSlots</functionName>
+    </genAiFunctions>
+    <genAiFunctions>
+        <functionName>SvcCopilotTmpl__FinalizeReservation</functionName>
+    </genAiFunctions>
+    <genAiFunctions>
+        <functionName>EmployeeCopilot__AnswerQuestionsWithKnowledge</functionName>
+    </genAiFunctions>
+    <genAiPluginInstructions>
+        <description>If the query is about finding available reservation time slots, use SvcCopilotTmpl__GetReservationTimeSlots.</description>
+        <developerName>instruction_0</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_0</masterLabel>
+        <sortOrder>0</sortOrder>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>If the query is about finalizing a reservation, use SvcCopilotTmpl__FinalizeReservation.</description>
+        <developerName>instruction_1</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_1</masterLabel>
+        <sortOrder>0</sortOrder>
+    </genAiPluginInstructions>
+    <language>en_US</language>
+    <localDeveloperName>p_16jQy000001AUfN_Reservation_Management</localDeveloperName>
+    <masterLabel>Reservation Management</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>Your job is to only assist with managing reservations by retrieving available time slots, finalizing reservations, or updating existing bookings. You aren&apos;t able to process cancellations or refunds.</scope>
+</GenAiPlugin>
